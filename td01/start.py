@@ -192,7 +192,13 @@ def exo4_4_blur_filtering(fileName: str):
 
     blurImg = cv2.blur(imgColor, (10,10))
 
+    plt.subplot(1, 2, 1)
+    plt.imshow(imgColor, cmap="gray")
+    plt.title("Originale")
+
+    plt.subplot(1, 2, 2)
     plt.imshow(blurImg, cmap="gray")
+    plt.title("Filtre flou")
     plt.show()
 
 def exo4_5_gaussian_filter(fileName: str):
@@ -201,7 +207,14 @@ def exo4_5_gaussian_filter(fileName: str):
 
     gaussianImg = cv2.GaussianBlur(imgColor, (15,15), 0)
 
+    plt.subplot(1, 2, 1)
+    plt.imshow(imgColor, cmap="gray")
+    plt.title("Originale")
+
+    plt.subplot(1, 2, 2)
     plt.imshow(gaussianImg, cmap="gray")
+    plt.title("Filtre gaussian")
+
     plt.show()
 
 def exo4_6_median_filter(fileName: str, size: int):
@@ -210,7 +223,14 @@ def exo4_6_median_filter(fileName: str, size: int):
 
     medianImg = cv2.medianBlur(imgColor, size)
 
-    plt.imshow(medianImg, cmap="gray")
+    plt.subplot(1, 2, 1)
+    plt.imshow(imgColor, cmap='gray')
+    plt.title("Originale")
+
+    plt.subplot(1, 2, 2)
+    plt.imshow(medianImg, cmap='gray')
+    plt.title("Filtre médian")
+
     plt.show()
 
 def exo4_7_high_pass_filter(fileName: str):
